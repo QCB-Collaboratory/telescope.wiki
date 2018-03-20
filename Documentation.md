@@ -1,6 +1,6 @@
 ## Intro to Telescope for Dummies
 
-This is an old-school, grass-fed, hand-written documentation to help people get started with self-hosting Telescope and/or contributing to the project.
+This is an old-school, grass-fed, hand-written documentation to help people get started with self-hosting Telescope and/or contributing to the project. We welcome suggestions and/or contributions, so please contact us with any feedback!
 
 ### What is Telescope?
 
@@ -10,14 +10,14 @@ Telescope is an open source software for visualizing your job status on your com
 
 To install Telescope, you can use either PIP or ```setup.py```.
 
-### PIP
+### Using PIP
 
 Simply run on your terminal:
 ```
 pip install git+https://github.com/QCB-Collaboratory/telescope
 ```
 
-### ```setup.py``` script
+### Using the ```setup.py``` script
 
 1. Clone the Telescope repository. For instance, you can run the following on your terminal:
 ```
@@ -41,12 +41,12 @@ sudo python setup.py
 
 To run a self-hosted version of Telescope, you will need the following items.
 
-* Install Telescope
+* Successful installation of Telescope
 * Configuration file with credentials to connect the server and list of usernames
-* Python script that starts the server
-* Leave the server running in the background
+* Python script that starts the server (provided in test directory in Telescope repo)
+* A running server in the background
 
- Each item is described in details below.
+ Each item is described in detail below.
 
 <br />
 
