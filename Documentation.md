@@ -1,23 +1,25 @@
+## Intro to Telescope for Dummies
+
 This is an old-school, grass-fed, hand-written documentation to help people get started with self-hosting Telescope and/or contributing to the project.
 
-## What is Telescope?
+### What is Telescope?
 
-...
+Telescope is an open source software for visualizing your job status on your computing cluster. It uses a secure login protocol, so a password isn't needed each time one logs in to the cluster. We plan to implement new features, such as ```htop``` for real-time monitoring of your nodes, in the future.
 
 ## Installation process
 
-To install Telescope, you can use either PIP or setup.py.
+To install Telescope, you can use either PIP or ```setup.py```.
 
 ### PIP
 
-Simply run on your your terminal
+Simply run on your terminal:
 ```
-pip install git+https://github.com/QCB-Collaboratory//telescope
+pip install git+https://github.com/QCB-Collaboratory/telescope
 ```
 
-### setup.py script
+### ```setup.py``` script
 
-1. Clone Telescope repository. For instance, you can run the following on your terminal:
+1. Clone the Telescope repository. For instance, you can run the following on your terminal:
 ```
 git clone https://github.com/QCB-Collaboratory/telescope
 ```
@@ -27,7 +29,8 @@ git clone https://github.com/QCB-Collaboratory/telescope
 cd telescope
 ```
 
-3. Run the setup.py install script as root or with sudo.
+3. Run the ```setup.py``` install script as root or with sudo (you will be asked to authenticate). **Note: Be careful when using sudo.**
+
 ```
 sudo python setup.py
 ```
@@ -49,7 +52,7 @@ To run a self-hosted version of Telescope, you will need the following items.
 
 ### Configuration file
 
-You need to create a file name ```config.ini``` with the following format:
+You need to create a file named ```config.ini``` with the following format (copy this block of code into a text editor, and make sure to save with a ```.ini``` extension):
 ```
 [CREDENTIALS]
 USER   = <USERNAME>
@@ -62,3 +65,23 @@ USER1 = <USERNAME>
 
 By using the configuration file above, telescope will attempt to connect to the server by using ssh key pairs. If passwords are necessary, set your password as the second option in the CREDENTIALS group.
 
+## Running a test
+
+There is a test directory in the telescope repository that contains a ```RunTelescope.py``` script. If Telescope was installed correctly (using PIP or ```setup.py```), then ```RunTelescope.py``` should open a web browser with the Telescope interface, provided you have a config file with valid username and server address in the current directory.
+
+Here is a copy of ```RunTelescope.py```:
+
+```python
+import telescope
+
+server = telescope.server()
+server.run()
+```
+
+If you would like to point telescope to a specific directory with your config file, you can customize the ```RunTelescope.py``` script to reflect the path to your ```config.ini```:
+
+```python
+server = telescope.server(config = '/path/to/config.ini' )
+```
+
+# Happy Coding!
