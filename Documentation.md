@@ -50,8 +50,6 @@ To run a self-hosted version of Telescope, you will need the following items.
 
  Each item is described in detail below.
 
-<br />
-
 ### Configuration file
 
 You need to create a file named ```config.ini``` with the following format (copy this block of code into a text editor, and make sure to save with a ```.ini``` extension):
