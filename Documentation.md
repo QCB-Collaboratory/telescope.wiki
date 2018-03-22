@@ -67,7 +67,7 @@ USER1 = <USERNAME>
 
 By using the configuration file above, Telescope will attempt to connect to the server by using ssh key pairs. If passwords are necessary, set your password as the second option in the CREDENTIALS group.
 
-## Running a test
+### Starting a Telescope Server
 
 There is a test directory in the telescope repository that contains a ```RunTelescope.py``` script. If Telescope was installed correctly (using PIP or ```setup.py```), then ```RunTelescope.py``` should open a web browser with the Telescope interface, provided you have a config file with valid username and server address in the current directory.
 
@@ -86,4 +86,4 @@ If you would like to point Telescope to a specific directory with your config fi
 server = telescope.server(config = '/path/to/config.ini' )
 ```
 
-# Happy Coding!
+### Happy Coding!
