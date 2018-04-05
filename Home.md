@@ -8,12 +8,18 @@ Welcome to Telescope's Wiki. Here you will find more information about this proj
 * Screenshots
 * Live demo
 
-### What is Telescope?
+<br />
+## What is Telescope?
 
-Telescope is an open source software for visualizing the status of your jobs on your computing cluster. It uses a secure login protocol, so a password isn't required each time one connects to the cluster. We plan to implement new features, such as ```htop``` for real-time monitoring of your nodes, in the future.
+Telescope is an interactive system that interfaces with high-performance computational clusters to deliver an intuitive user interface to control and monitor in real time. For instance, Telescope allows users to track jobs with their smartphones, displaying in real time partial outputs or possible warning and error messages. Telescope includes the following functionality: 
 
+1. tracking the progress and performance of running bioinformatics tools, displaying the current output in real-time in the browser;
+2. interacting with the computational cluster with minimal effort, allowing cancellation and/or rescheduling of jobs with different parameters, or new jobs queuing;
+3. using archived statistics about previous jobs to estimate resources necessary for future jobs.
 
-### Screenshots
+Telescope was designed to natively operate with a simple and straightforward interface using Web 2.0 compatible with most modern devices (e.g. tablets and personal smartphones). Moreover, Telescope assumes very little from the server side: the existence of a scheduling system (e.g. Sun Grid Engine, SLURM, etc.) and SSH connection, both featured in virtually all cluster systems dedicated to high-performance computing. Telescope uses PBKDF cryptography to store and employ user credentials when establishing SSH connections.
+
+## Screenshots
 
 Telescope uses bootstrap to display information about your job on your browser. For this reason, it is compatible with smaller devices such as smartphones. We are sharing below some screenshots of Telescope running on our controlled server.
 
@@ -32,6 +38,6 @@ Mobile version:
 <a href="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_mobileversion.png" target="_blank"><img src="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_mobileversion.png" width="400"></a>
 
 
-### Live-demo
+## Live-demo
 
 We are setting up a live-demo that should be online by April 6th. This live demo will consist of a Telescope server monitoring jobs in real time in a controlled environment. Although starting new jobs will not be permitted, you will be able to cancel and resubmit previously defined jobs, as well as see partial outputs of current jobs in real time.
