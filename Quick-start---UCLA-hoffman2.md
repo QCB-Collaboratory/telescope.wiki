@@ -1,10 +1,6 @@
-In this quick start guide, we present how to host Telescope for a group of users using the hoffman2 computational facility available at UCLA.
+In this quick start guide, we present how to host Telescope for a group of users using the [hoffman2](https://idre.ucla.edu/hoffman2) computational facility available at UCLA. To test Telescope, we are also providing a test script ```generate_test.py``` which performs a series of calculations and saves the output periodically.
 
-# Self-hosted Telescope for UCLA Hoffman2
-
-This is an example to test if telescope is able to find your jobs on the remote server. For simplicity, we will assume we are working on the server [hoffman2.idre.ucla.edu](https://idre.ucla.edu/hoffman2). The script ```generate_test.py``` performs repeated diagonalizations and writes the eigenvalues on a output file.
-
-** This is just a temporary test procedure while we continue to develop telescope further. ** If you're not in contact with developers, we don't recommend using telescope.
+**This is just a temporary test procedure while we continue to develop telescope further.** If you are interested in using Telescope, please [get in touch with us](https://github.com/QCB-Collaboratory/telescope#contact-bugs-and-suggestions) and we will be more than happy with helping you setting Telescope up.
 
 
 ## Instructions start a test job on hoffman2
