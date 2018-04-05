@@ -64,4 +64,4 @@ Finally, run
 ```shell
 python telescope.py
 ```
-Open a browser and access localhost:4000. You should see telescope on there.
+In principle, a browser tab should open automatically with Telescope. If it doesn't open, or if you close that tab, you can always access Telescope using localhost:4000.
