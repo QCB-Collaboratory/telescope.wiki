@@ -3,6 +3,7 @@ Welcome to Telescope's Wiki. Here you will find more information about this proj
 #### Table of contents
 
 <img align="right" width="100" src="../raw/master/resources/telescope_icon.png">
+
 * What is Telescope?
 * Screenshots
 * Live demo
