@@ -1,8 +1,8 @@
 Welcome to Telescope's Wiki. Here you will find more information about this project.
 
-#### Table of contents
-
 <img align="right" width="100" src="../raw/master/resources/telescope_icon.png">
+
+#### Table of contents
 
 * What is Telescope?
 * Screenshots
