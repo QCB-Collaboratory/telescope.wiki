@@ -1,6 +1,6 @@
 Welcome to Telescope's Wiki. Here you will find more information about this project.
 
-<img width="200" src="../raw/master/resources/telescope_icon.png">
+<img width="100" src="../raw/master/resources/telescope_icon.png">
 
 ### What is Telescope?
 
@@ -11,6 +11,16 @@ Telescope is an open source software for visualizing the status of your jobs on 
 
 Telescope uses bootstrap to display information about your job on your browser. For this reason, it is compatible with smaller devices such as smartphones. We are sharing below some screenshots of Telescope running on our controlled server.
 
+<a href="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_fullscreen.png" target=_blank><img src="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_fullscreen.png" width="400"></a>
+
+Clicking on a job id, you can see information about your job and the current standard output:
+<a href="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_jobinfo.png" target=_blank><img src="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_jobinfo.png" width="400"></a>
+
+If you add a TELESCOPE-WATCH tag anywhere in your script, you can direct Telescope to the right output file:
+<a href="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_customfile.png" target=_blank><img src="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_customfile.png" width="400"></a>
+
+Mobile version:
+<a href="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_mobileversion.png" target=_blank><img src="https://github.com/QCB-Collaboratory/telescope/raw/master/resources/screenshots/Telescope_mobileversion.png" width="400"></a>
 
 
 ### Live-demo
