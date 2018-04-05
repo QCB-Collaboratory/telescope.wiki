@@ -1,6 +1,6 @@
 Welcome to Telescope's Wiki. Here you will find more information about this project.
 
-<img align="right" width="100" src="../raw/master/resources/telescope_icon.png">
+<img align="right" width="150" src="../raw/master/resources/telescope_icon.png">
 
 #### Table of contents
 
