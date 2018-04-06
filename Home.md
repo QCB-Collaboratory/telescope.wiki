@@ -1,7 +1,5 @@
 Welcome to Telescope's Wiki. Here you will find more information about this project.
 
-<img align="right" width="150" style="padding: 30px 300px;" src="../raw/master/resources/telescope_icon.png">
-
 #### Table of contents
 
 * What is Telescope?
@@ -11,6 +9,8 @@ Welcome to Telescope's Wiki. Here you will find more information about this proj
 <br />
 
 ## What is Telescope?
+
+<img align="right" width="150" src="../raw/master/resources/telescope_icon.png">
 
 Telescope is an interactive system that interfaces with high-performance computational clusters to deliver an intuitive user interface to control and monitor in real time. For instance, Telescope allows users to track jobs with their smartphones, displaying in real time partial outputs or possible warning and error messages. Telescope includes the following functionality: 
 
