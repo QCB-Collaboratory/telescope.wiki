@@ -5,7 +5,7 @@ Welcome to Telescope's Wiki. Here you will find more information about this proj
 * What is Telescope?
 * Screenshots
 * Live demo
-* Contact us
+* [Contact us](#contact-us)
 
 <br />
 
