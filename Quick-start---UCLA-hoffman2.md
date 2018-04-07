@@ -1,8 +1,8 @@
 In this quick start guide, we present how to host Telescope for a group of users using the [hoffman2](https://idre.ucla.edu/hoffman2) computational facility available at UCLA. To test Telescope, we are also providing a test script ```generate_test.py``` which performs a series of calculations and saves the output periodically.
 
-If you find bugs or have comments, we would appreciate if you could [leave us a message](https://github.com/QCB-Collaboratory/telescope#contact-bugs-and-suggestions).
+If you find bugs or have comments, we would appreciate if you could [leave us a message](https://github.com/QCB-Collaboratory/telescope/wiki#contact-us).
 
-**This is just a temporary test procedure while we continue to develop telescope further.** If you are interested in using Telescope, please [get in touch with us](https://github.com/QCB-Collaboratory/telescope#contact-bugs-and-suggestions) and we will be more than happy with helping you setting Telescope up.
+**This is just a temporary test procedure while we continue to develop telescope further.** If you are interested in using Telescope, please [get in touch with us](https://github.com/QCB-Collaboratory/telescope/wiki#contact-us) and we will be more than happy with helping you setting Telescope up.
 
 
 ## Instructions start a test job on hoffman2
