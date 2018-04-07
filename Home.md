@@ -44,7 +44,7 @@ Mobile version:
 
 We are setting up a live-demo that should be online by April 6th. This live demo will consist of a Telescope server monitoring jobs in real time in a controlled environment. Although starting new jobs will not be permitted, you will be able to cancel and resubmit previously defined jobs, as well as see partial outputs of current jobs in real time.
 
-## Contact
+## Contact us
 
 Telescope is developed by a small group of people, mostly located at the University of California Los Angeles. If you find bugs and/or have suggestions for Telescope, feel free to reach out to us through:
 
