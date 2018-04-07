@@ -2,9 +2,9 @@ Welcome to Telescope's Wiki. Here you will find more information about this proj
 
 #### Table of contents
 
-* What is Telescope?
-* Screenshots
-* Live demo
+* [What is Telescope?](#what-is-telescope)
+* [Screenshots](#Screenshots)
+* [Live demo](#live-demo)
 * [Contact us](#contact-us)
 
 <br />
